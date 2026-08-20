@@ -5,7 +5,6 @@
 [![Website](https://img.shields.io/badge/bitfiel.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bitfiel.com)
 [![Blog](https://img.shields.io/badge/Blog-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hixichen.github.io/about/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hixichen)
-[![X](https://img.shields.io/badge/@xichen0425-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/xichen0425)
 
 </div>
 
@@ -20,6 +19,7 @@
 - 🧭 Building resilient, distributed systems — cross-region replication, Raft consensus, high-availability design
 - 📦 Long-time interest in **runtime & workload isolation** — from CRIU-based container live migration and ARM TrustZone early in my career, to container/sandbox isolation today
 - 🧠 Currently exploring **identity observability with knowledge graphs for AI agents**, policy-as-code (OPA), eBPF, and WebAssembly — see my [BSides Seattle 2026 talk](https://www.youtube.com/watch?v=JBdDvQ1QnzA) below
+- ⛓️ Also into **blockchain & cryptography** — co-authored the [Kite whitepaper](https://gokite.ai/kite-whitepaper) on trustless payment infrastructure for agentic AI
 - ✍️ I write about security & distributed systems on [my blog](https://hixichen.github.io/about/)
 - 💬 Open to chatting about open source, security architecture, or infra design — feel free to reach out
 
@@ -56,6 +56,7 @@
 ![eBPF](https://img.shields.io/badge/eBPF-000000?style=flat-square&logo=linux&logoColor=white)
 ![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white)
 ![GraphDB](https://img.shields.io/badge/Knowledge_Graphs-4B8BBE?style=flat-square&logo=neo4j&logoColor=white)
+![Blockchain](https://img.shields.io/badge/Blockchain-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
 
 ---
 
@@ -93,6 +94,13 @@ Early in my career, before it was called "sandboxing" — checkpoint/restore con
 
 ---
 
+### 📚 Publications
+
+**[Trustless Payment Infrastructure for Agentic AI](https://gokite.ai/kite-whitepaper)** — Kite whitepaper, co-author
+An identity and payment solution for AI agents — my entry point into blockchain and applied cryptography.
+
+---
+
 ### ⚙️ At Baseten
 
 - 🔑 **[OIDC authentication](https://docs.baseten.co/organization/oidc)** — lets Baseten deployments authenticate to cloud resources (S3, container registries) with short-lived OIDC tokens instead of long-lived credentials
@@ -102,37 +110,12 @@ Early in my career, before it was called "sandboxing" — checkpoint/restore con
 
 ### 📌 Pinned Work
 
-<div align="center">
-
-<a href="https://github.com/hixichen/docker_based_cloudlet">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hixichen&repo=docker_based_cloudlet&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/hixichen/kube-oidc-fed">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hixichen&repo=kube-oidc-fed&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/hixichen/kube-iam-assume">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hixichen&repo=kube-iam-assume&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/hixichen/sshgateway">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hixichen&repo=sshgateway&theme=tokyonight&hide_border=true" />
-</a>
-
-</div>
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=hixichen&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hixichen&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=hixichen&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=hixichen&theme=tokyonight&no-frame=true&row=1&column=6&margin-w=8" />
-
-</div>
+| Repo | Stars | What it does |
+|---|:---:|---|
+| [`docker_based_cloudlet`](https://github.com/hixichen/docker_based_cloudlet) | ⭐19 | Container-based cloudlet with live migration using CRIU |
+| [`kube-oidc-fed`](https://github.com/hixichen/kube-oidc-fed) | | Pods on any number of Kubernetes clusters get AWS/GCP credentials via a single OIDC identity provider |
+| [`kube-iam-assume`](https://github.com/hixichen/kube-iam-assume) | ⭐5 | Secretless cloud access for any Kubernetes cluster — EKS-style IRSA for self-hosted clusters |
+| [`sshgateway`](https://github.com/hixichen/sshgateway) | | SSH CA-based authentication termination proxy with Kubernetes service-account validation |
 
 ---
 
