@@ -13,12 +13,13 @@
 
 ### 🎯 About Me
 
-- 🔐 I build **security & identity infrastructure** — zero-trust architectures, secret management, and key management services
+- 🔐 I design and build **security & identity infrastructure** for multi-tenant, multi-cloud systems — secrets management, KMS, workload identity federation, and zero-trust architectures
 - 🛠️ Currently: **Software Engineer @ [Baseten](https://baseten.co)**, previously Uber and VMware Tanzu
-- 🕸️ Deep in **SPIFFE/SPIRE, Vault, JWT/PKI, and Okta** — I led a migration from OneLogin to Okta with passwordless auth
+- 🕸️ Deep in **SPIFFE/SPIRE, Vault, JWT/PKI, and Okta** — I led Uber's migration from OneLogin to Okta, introducing passwordless auth and JIT/PAM access patterns
 - ☁️ Cloud-native engineering across **GCP & AWS**, Kubernetes, Docker, Terraform, and GitOps (ArgoCD)
 - 🧭 Building resilient, distributed systems — cross-region replication, Raft consensus, high-availability design
-- 🧠 Exploring **identity observability with knowledge graphs for AI agents**, policy-as-code (OPA), eBPF, and WebAssembly
+- 📦 Long-time interest in **runtime & workload isolation** — from CRIU-based container live migration and ARM TrustZone early in my career, to container/sandbox isolation today
+- 🧠 Currently exploring **identity observability with knowledge graphs for AI agents**, policy-as-code (OPA), eBPF, and WebAssembly — see my [BSides Seattle 2026 talk](https://www.youtube.com/watch?v=JBdDvQ1QnzA) below
 - ✍️ I write about security & distributed systems on [my blog](https://hixichen.github.io/about/)
 - 💬 Open to chatting about open source, security architecture, or infra design — feel free to reach out
 
@@ -58,6 +59,47 @@
 
 ---
 
+### 🏗️ Selected Work
+
+**🔑 Secrets & Key Management**
+Building and hardening secrets infrastructure — encryption, key derivation, and policy-driven access.
+- [`hcl-to-spicedb`](https://github.com/hixichen/hcl-to-spicedb) — converts Vault HCL policy into SpiceDB (Zanzibar-style) fine-grained authorization
+- [`kdf-golang`](https://github.com/hixichen/kdf-golang) — key derivation function reference implementation in Go
+- [`golang_openssl_private_encrypt_rsa`](https://github.com/hixichen/golang_openssl_private_encrypt_rsa) ⭐3 — RSA PKCS1.5 private encryption in Go
+- [`secrets-sharing-poc`](https://github.com/hixichen/secrets-sharing-poc) — a design for sharing secrets safely in/outside a company
+
+**🌐 Multi-Cloud & Workload Identity Federation**
+- [`kube-oidc-fed`](https://github.com/hixichen/kube-oidc-fed) — lets pods on *any number* of Kubernetes clusters get AWS/GCP credentials from a single OIDC identity provider, without per-cluster OIDC registration
+- [`kube-iam-assume`](https://github.com/hixichen/kube-iam-assume) ⭐5 — secretless cloud access for any Kubernetes cluster; brings EKS-style IRSA to self-hosted clusters
+- [`kubeAssume-quick-poc`](https://github.com/hixichen/kubeAssume-quick-poc) — companion proof-of-concept for the above
+
+**🪪 Identity, Okta Migration & JIT/PAM**
+- Led Uber's migration from OneLogin → Okta, rolling out passwordless authentication and just-in-time (JIT) privileged access management (PAM) patterns to cut down standing access
+- [`okta-jwt-cli`](https://github.com/hixichen/okta-jwt-cli) — CLI for Okta JWT operations using the Private Key JWT auth method
+- [`sshgateway`](https://github.com/hixichen/sshgateway) / [`sshproxy`](https://github.com/hixichen/sshproxy) — SSH CA-based authentication termination proxy with Kubernetes service-account validation
+
+**📦 Runtime Isolation: CRIU & ARM TrustZone**
+Early in my career, before it was called "sandboxing" — checkpoint/restore container live migration and hardware-backed isolation.
+- [`docker_based_cloudlet`](https://github.com/hixichen/docker_based_cloudlet) ⭐19 — container-based cloudlet with live migration using CRIU
+- [`CRIU_docker`](https://github.com/hixichen/CRIU_docker) ⭐4 — Docker live-migration testing with CRIU
+- Hands-on work with **ARM TrustZone** for hardware-backed trusted execution and isolation
+
+---
+
+### 🎤 Talks
+
+**BSides Seattle 2026** — *"Identity Observability with Knowledge Graph: Beyond Monitoring to Enforcement"*
+[▶️ Watch on YouTube](https://www.youtube.com/watch?v=JBdDvQ1QnzA) · [📄 Write-up on Security Boulevard](https://securityboulevard.com/2026/06/bsides-seattle-2026-identity-observability-with-knowledge-graph-beyond-monitoring-to-enforcement/)
+
+---
+
+### ⚙️ At Baseten
+
+- 🔑 **[OIDC authentication](https://docs.baseten.co/organization/oidc)** — lets Baseten deployments authenticate to cloud resources (S3, container registries) with short-lived OIDC tokens instead of long-lived credentials
+- 🖥️ **[SSH access to training jobs](https://docs.baseten.co/training/ssh)** — full terminal access into running training containers on Baseten-managed GPU hardware for debugging and inspection
+
+---
+
 ### 📌 Pinned Work
 
 <div align="center">
@@ -65,14 +107,14 @@
 <a href="https://github.com/hixichen/docker_based_cloudlet">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=hixichen&repo=docker_based_cloudlet&theme=tokyonight&hide_border=true" />
 </a>
-<a href="https://github.com/hixichen/golang_openssl_private_encrypt_rsa">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hixichen&repo=golang_openssl_private_encrypt_rsa&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/hixichen/kube-oidc-fed">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hixichen&repo=kube-oidc-fed&theme=tokyonight&hide_border=true" />
 </a>
-<a href="https://github.com/hixichen/k8s-as-infra">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hixichen&repo=k8s-as-infra&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/hixichen/kube-iam-assume">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hixichen&repo=kube-iam-assume&theme=tokyonight&hide_border=true" />
 </a>
-<a href="https://github.com/hixichen/deploy-open-source-vault-on-gke">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hixichen&repo=deploy-open-source-vault-on-gke&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/hixichen/sshgateway">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hixichen&repo=sshgateway&theme=tokyonight&hide_border=true" />
 </a>
 
 </div>
