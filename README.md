@@ -96,6 +96,9 @@ Early in my career, before it was called "sandboxing" — checkpoint/restore con
 
 ### 📚 Publications
 
+**[Kubernetes Secrets Handbook](https://www.amazon.com/Kubernetes-Secrets-Handbook-production-grade-management/dp/180512322X)** — Packt Publishing, 2024, co-author (with Emmanouil Gkatziouras and Rom Adams)
+Design, implement, and maintain production-grade Kubernetes Secrets management solutions.
+
 **[Trustless Payment Infrastructure for Agentic AI](https://gokite.ai/kite-whitepaper)** — Kite whitepaper, co-author
 An identity and payment solution for AI agents — my entry point into blockchain and applied cryptography.
 
