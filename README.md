@@ -13,8 +13,8 @@
 ### 🎯 About Me
 
 - 🔐 I lead **security & identity infrastructure** for multi-tenant, multi-cloud platforms — secrets management, KMS, workload identity federation, and zero-trust architectures
-- 🛠️ Currently: **Software Engineer @ [Baseten](https://baseten.co)**, where I own OIDC workload authentication and SSH access for training workloads; previously Uber and VMware Tanzu
-- 🕸️ I led Uber's **OneLogin → Okta** migration across the organization — passwordless authentication and JIT/PAM access patterns that cut standing privilege — and go deep on **SPIFFE/SPIRE, Vault, and JWT/PKI** daily
+- 🛠️ Currently: **Software Engineer @ [Baseten](https://baseten.co)**, where I own OIDC workload authentication and SSH access for training workloads; spent 6 years at Uber owning secrets infrastructure, secrets management, KMS, and workload identity, and before that VMware Tanzu
+- 🕸️ At Uber, I led the **OneLogin → Okta** identity provider migration, introducing passwordless authentication and **JIT/PAM** access patterns that cut standing privilege — and go deep on **SPIFFE/SPIRE, Vault, and JWT/PKI** daily
 - ☁️ Cloud-native engineering across **GCP & AWS**, Kubernetes, Docker, Terraform, and GitOps (ArgoCD)
 - 🧭 Building resilient, distributed systems — cross-region replication, Raft consensus, high-availability design
 - 📦 Long-time interest in **runtime & workload isolation** — from CRIU-based container live migration and ARM TrustZone early in my career, to container/sandbox isolation today
@@ -113,6 +113,9 @@ Design, implement, and maintain production-grade Kubernetes Secrets management s
 
 **[Trustless Payment Infrastructure for Agentic AI](https://gokite.ai/kite-whitepaper)** — Kite whitepaper, co-author
 An identity and payment solution for AI agents — my entry point into blockchain and applied cryptography.
+
+**["Building Uber's Multi-Cloud Secrets Management Platform to Enhance Security"](https://www.uber.com/us/en/blog/building-ubers-multi-cloud-secrets-management-platform/)** — Uber Engineering Blog, co-author (with Matt Mathew, Ludi Li, and Yiting Fan)
+How Uber built a centralized secrets management system across multiple cloud environments to prevent credential exposure and automate secret rotation at scale across thousands of microservices.
 
 ---
 
