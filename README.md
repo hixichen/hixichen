@@ -131,12 +131,10 @@ Investor and advisor to early-stage teams building security and AI infrastructur
 
 ### ⚙️ At Baseten
 
+Baseten's first dedicated security engineer — I own security end-to-end: workload identity, platform security, cloud security, container security, and JIT/PAM across Baseten's infrastructure. Representative work:
+
 - 🔑 **[OIDC authentication](https://docs.baseten.co/organization/oidc)** — lets Baseten deployments authenticate to cloud resources (S3, container registries) with short-lived OIDC tokens instead of long-lived credentials
 - 🖥️ **[SSH access to training jobs](https://docs.baseten.co/training/ssh)** — full terminal access into running training containers on Baseten-managed GPU hardware for debugging and inspection
-- 📦 **Container security** — hardening the model-serving container path
-- 🏗️ **Platform security** — securing the infrastructure Baseten's inference and training workloads run on
-- ☁️ **Cloud security** — multi-cloud access control and workload identity for Baseten's infrastructure
-- ⏱️ **JIT/PAM** — just-in-time, privileged access patterns to cut down standing access internally
 
 ---
 
