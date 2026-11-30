@@ -18,6 +18,7 @@
 - ☁️ Cloud-native engineering across **GCP & AWS**, Kubernetes, Docker, Terraform, and GitOps (ArgoCD)
 - 🧭 Building resilient, distributed systems — cross-region replication, Raft consensus, high-availability design
 - 📦 Long-time interest in **runtime & workload isolation** — from CRIU-based container live migration and ARM TrustZone early in my career, to container/sandbox isolation today
+- 🦀 For fun: currently poking at a **Rust-based eBPF/LSM** project
 - 🧠 Speaking and writing on **identity observability with knowledge graphs for AI agents**, policy-as-code (OPA), and eBPF — see my [BSides Seattle 2026 talk](https://www.youtube.com/watch?v=JBdDvQ1QnzA) below
 - ⛓️ Also into **blockchain & cryptography** — co-authored the [Kite whitepaper](https://gokite.ai/kite-whitepaper) on trustless payment infrastructure for agentic AI
 - ✍️ Co-author of the [Kubernetes Secrets Handbook](https://www.amazon.com/Kubernetes-Secrets-Handbook-production-grade-management/dp/180512322X) (Packt, 2024) and a regular writer on security & distributed systems at [my blog](https://hixichen.github.io/about/)
@@ -83,7 +84,7 @@ Building and hardening secrets infrastructure — encryption, key derivation, an
 **🌐 Multi-Cloud & Workload Identity Federation**
 - [`kube-oidc-fed`](https://github.com/hixichen/kube-oidc-fed) — lets pods on *any number* of Kubernetes clusters get AWS/GCP credentials from a single OIDC identity provider, without per-cluster OIDC registration
 - [`kube-iam-assume`](https://github.com/hixichen/kube-iam-assume) ⭐5 — secretless cloud access for any Kubernetes cluster; brings EKS-style IRSA to self-hosted clusters
-- [`svidlet`](https://github.com/hixichen/svidlet) ⭐3 — experimental SPIFFE X.509 issuer for Kubernetes, in Rust: one static binary, one DaemonSet, no control plane — pod identity across multiple clusters
+- [`svidlet`](https://github.com/hixichen/svidlet) ⭐3 — side project toward a unified workload identity solution across multiple clouds: a SPIFFE X.509 issuer for Kubernetes, in Rust, one static binary, one DaemonSet, no control plane
 - [`kubeAssume-quick-poc`](https://github.com/hixichen/kubeAssume-quick-poc) — companion proof-of-concept for the above
 
 **🪪 Identity, Okta Migration & JIT/PAM**
