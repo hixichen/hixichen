@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Chen+Xi+%F0%9F%91%8B;Software+Engineer+%40+Baseten;Cloud+%2F+Identity+%2F+Security+Infrastructure;SPIFFE+%C2%B7+Vault+%C2%B7+Kubernetes+%C2%B7+Zero+Trust" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Chen+Xi+%F0%9F%91%8B;Software+Engineer+%40+Baseten;Platform+%26+Cloud+Security+Leadership;SPIFFE+%C2%B7+Vault+%C2%B7+Kubernetes+%C2%B7+Zero+Trust" alt="Typing SVG" />
 
 [![Website](https://img.shields.io/badge/bitfiel.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bitfiel.com)
 [![Blog](https://img.shields.io/badge/Blog-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hixichen.github.io/about/)
@@ -12,16 +12,24 @@
 
 ### 🎯 About Me
 
-- 🔐 I design and build **security & identity infrastructure** for multi-tenant, multi-cloud systems — secrets management, KMS, workload identity federation, and zero-trust architectures
-- 🛠️ Currently: **Software Engineer @ [Baseten](https://baseten.co)**, previously Uber and VMware Tanzu
-- 🕸️ Deep in **SPIFFE/SPIRE, Vault, JWT/PKI, and Okta** — I led Uber's migration from OneLogin to Okta, introducing passwordless auth and JIT/PAM access patterns
+- 🔐 I lead **security & identity infrastructure** for multi-tenant, multi-cloud platforms — secrets management, KMS, workload identity federation, and zero-trust architectures
+- 🛠️ Currently: **Software Engineer @ [Baseten](https://baseten.co)**, where I own OIDC workload authentication and SSH access for training workloads; previously Uber and VMware Tanzu
+- 🕸️ I led Uber's **OneLogin → Okta** migration across the organization — passwordless authentication and JIT/PAM access patterns that cut standing privilege — and go deep on **SPIFFE/SPIRE, Vault, and JWT/PKI** daily
 - ☁️ Cloud-native engineering across **GCP & AWS**, Kubernetes, Docker, Terraform, and GitOps (ArgoCD)
 - 🧭 Building resilient, distributed systems — cross-region replication, Raft consensus, high-availability design
 - 📦 Long-time interest in **runtime & workload isolation** — from CRIU-based container live migration and ARM TrustZone early in my career, to container/sandbox isolation today
-- 🧠 Currently exploring **identity observability with knowledge graphs for AI agents**, policy-as-code (OPA), eBPF — see my [BSides Seattle 2026 talk](https://www.youtube.com/watch?v=JBdDvQ1QnzA) below
+- 🧠 Speaking and writing on **identity observability with knowledge graphs for AI agents**, policy-as-code (OPA), and eBPF — see my [BSides Seattle 2026 talk](https://www.youtube.com/watch?v=JBdDvQ1QnzA) below
 - ⛓️ Also into **blockchain & cryptography** — co-authored the [Kite whitepaper](https://gokite.ai/kite-whitepaper) on trustless payment infrastructure for agentic AI
-- ✍️ I write about security & distributed systems on [my blog](https://hixichen.github.io/about/)
+- ✍️ Co-author of the [Kubernetes Secrets Handbook](https://www.amazon.com/Kubernetes-Secrets-Handbook-production-grade-management/dp/180512322X) (Packt, 2024) and a regular writer on security & distributed systems at [my blog](https://hixichen.github.io/about/)
 - 💬 Open to chatting about open source, security architecture, or infra design — feel free to reach out
+
+---
+
+### 🧭 Domain Focus
+
+- **Platform & Infrastructure Security** — the identity and trust foundations every workload depends on: SPIFFE/SPIRE workload identity, Vault-backed secrets and key management, and zero-trust service-to-service authentication on Kubernetes
+- **Cloud Security** — short-lived, secretless access to cloud APIs: OIDC workload identity federation, least-privilege IAM, policy-as-code (OPA), and multi-tenant isolation across GCP and AWS
+- **SSF / CAEP** — the [Shared Signals Framework](https://openid.net/specs/openid-sharedsignals-framework-1_0.html) and [Continuous Access Evaluation Protocol](https://openid.net/specs/openid-caep-1_0.html) from the OpenID Foundation: event-driven access revocation and risk signaling between identity providers and relying parties, so trust is re-evaluated on signals rather than fixed token lifetimes — I built an [SSF Hub implementation](https://github.com/hixichen/caep.dev/tree/main/ssf-hub)
 
 ---
 
@@ -42,8 +50,6 @@
 ![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 ![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
-![Atlantis](https://img.shields.io/badge/Atlantis-1B2C3D?style=flat-square)
-![Wiz](https://img.shields.io/badge/Wiz-000000?style=flat-square)
 
 **Identity & Security**
 
@@ -107,6 +113,15 @@ Design, implement, and maintain production-grade Kubernetes Secrets management s
 
 **[Trustless Payment Infrastructure for Agentic AI](https://gokite.ai/kite-whitepaper)** — Kite whitepaper, co-author
 An identity and payment solution for AI agents — my entry point into blockchain and applied cryptography.
+
+---
+
+### 💼 Angel Investing
+
+Investor and advisor to early-stage teams building security and AI infrastructure.
+
+- **[OpenSecura](https://www.opensecura.ai/)** — Angel Investor & Advisor. OpenAIDR is an AI detection and response platform that provides visibility into AI agents running on company computers and automatically enforces security policies to block unsafe actions before execution.
+- **[Super Durable](https://superdurable.io/)** — Angel Investor & Advisor. Dex is a durable execution platform that lets AI agents and workflows resume — not restart — after interruptions, handling failure recovery, durability, and observability automatically.
 
 ---
 
