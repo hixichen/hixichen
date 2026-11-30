@@ -18,7 +18,7 @@
 - ☁️ Cloud-native engineering across **GCP & AWS**, Kubernetes, Docker, Terraform, and GitOps (ArgoCD)
 - 🧭 Building resilient, distributed systems — cross-region replication, Raft consensus, high-availability design
 - 📦 Long-time interest in **runtime & workload isolation** — from CRIU-based container live migration and ARM TrustZone early in my career, to container/sandbox isolation today
-- 🧠 Currently exploring **identity observability with knowledge graphs for AI agents**, policy-as-code (OPA), eBPF, and WebAssembly — see my [BSides Seattle 2026 talk](https://www.youtube.com/watch?v=JBdDvQ1QnzA) below
+- 🧠 Currently exploring **identity observability with knowledge graphs for AI agents**, policy-as-code (OPA), eBPF — see my [BSides Seattle 2026 talk](https://www.youtube.com/watch?v=JBdDvQ1QnzA) below
 - ⛓️ Also into **blockchain & cryptography** — co-authored the [Kite whitepaper](https://gokite.ai/kite-whitepaper) on trustless payment infrastructure for agentic AI
 - ✍️ I write about security & distributed systems on [my blog](https://hixichen.github.io/about/)
 - 💬 Open to chatting about open source, security architecture, or infra design — feel free to reach out
@@ -54,7 +54,6 @@
 **Emerging Interests**
 
 ![eBPF](https://img.shields.io/badge/eBPF-000000?style=flat-square&logo=linux&logoColor=white)
-![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white)
 ![GraphDB](https://img.shields.io/badge/Knowledge_Graphs-4B8BBE?style=flat-square&logo=neo4j&logoColor=white)
 ![Blockchain](https://img.shields.io/badge/Blockchain-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
 
@@ -67,11 +66,13 @@ Building and hardening secrets infrastructure — encryption, key derivation, an
 - [`hcl-to-spicedb`](https://github.com/hixichen/hcl-to-spicedb) — converts Vault HCL policy into SpiceDB (Zanzibar-style) fine-grained authorization
 - [`kdf-golang`](https://github.com/hixichen/kdf-golang) — key derivation function reference implementation in Go
 - [`golang_openssl_private_encrypt_rsa`](https://github.com/hixichen/golang_openssl_private_encrypt_rsa) ⭐3 — RSA PKCS1.5 private encryption in Go
+- [`medicated-rsa`](https://github.com/hixichen/medicated-rsa) — Mediated RSA (mRSA) SDKs in Go, Python, and Rust: an additive split of the RSA private exponent between a member and a mediator, with a shared error contract and cross-language test vectors
 - [`secrets-sharing-poc`](https://github.com/hixichen/secrets-sharing-poc) — a design for sharing secrets safely in/outside a company
 
 **🌐 Multi-Cloud & Workload Identity Federation**
 - [`kube-oidc-fed`](https://github.com/hixichen/kube-oidc-fed) — lets pods on *any number* of Kubernetes clusters get AWS/GCP credentials from a single OIDC identity provider, without per-cluster OIDC registration
 - [`kube-iam-assume`](https://github.com/hixichen/kube-iam-assume) ⭐5 — secretless cloud access for any Kubernetes cluster; brings EKS-style IRSA to self-hosted clusters
+- [`svidlet`](https://github.com/hixichen/svidlet) ⭐3 — experimental SPIFFE X.509 issuer for Kubernetes, in Rust: one static binary, one DaemonSet, no control plane — pod identity across multiple clusters
 - [`kubeAssume-quick-poc`](https://github.com/hixichen/kubeAssume-quick-poc) — companion proof-of-concept for the above
 
 **🪪 Identity, Okta Migration & JIT/PAM**
