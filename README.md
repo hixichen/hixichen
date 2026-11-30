@@ -42,6 +42,8 @@
 ![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 ![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
+![Atlantis](https://img.shields.io/badge/Atlantis-1B2C3D?style=flat-square)
+![Wiz](https://img.shields.io/badge/Wiz-000000?style=flat-square)
 
 **Identity & Security**
 
@@ -50,10 +52,13 @@
 ![OPA](https://img.shields.io/badge/OPA-7B16FF?style=flat-square&logo=openpolicyagent&logoColor=white)
 ![Okta](https://img.shields.io/badge/Okta-007DC1?style=flat-square&logo=okta&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![OpenFGA](https://img.shields.io/badge/OpenFGA-2C4BFF?style=flat-square)
+![PAM/JIT](https://img.shields.io/badge/PAM%2FJIT-4B0082?style=flat-square)
 
 **Emerging Interests**
 
 ![eBPF](https://img.shields.io/badge/eBPF-000000?style=flat-square&logo=linux&logoColor=white)
+![Kernel LSM](https://img.shields.io/badge/Kernel_LSM-000000?style=flat-square&logo=linux&logoColor=white)
 ![GraphDB](https://img.shields.io/badge/Knowledge_Graphs-4B8BBE?style=flat-square&logo=neo4j&logoColor=white)
 ![Blockchain](https://img.shields.io/badge/Blockchain-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
 
